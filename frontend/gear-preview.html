@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Curved Gear Icon</title>
+<style>
+  body{background:#0d1117;color:#e6edf3;font-family:-apple-system,'Segoe UI',Roboto,sans-serif;padding:40px;display:flex;flex-direction:column;gap:28px;}
+  h1{font-size:16px;font-weight:600;margin:0;}
+  p{font-size:12px;color:#9aa4b2;margin:0;max-width:620px;line-height:1.6;}
+  .row{display:flex;align-items:center;gap:22px;flex-wrap:wrap;}
+  .tile{width:300px;height:300px;border-radius:70px;background:
+    radial-gradient(circle at 30% 22%, rgba(255,255,255,.06), transparent 38%),
+    linear-gradient(160deg,#1c2333,#111522 70%);
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 18px 40px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.08);position:relative;}
+  .grid{position:absolute;inset:0;border-radius:70px;overflow:hidden;opacity:.5;}
+  .grid i{position:absolute;background:rgba(255,255,255,.05);}
+  .grid i.v{width:1px;top:0;bottom:0;} .grid i.h{height:1px;left:0;right:0;}
+  .tile svg,.tile img{width:210px;height:210px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.4));}
+  .chip{display:flex;flex-direction:column;gap:6px;align-items:center;}
+  .cap{font-size:11px;color:#9aa4b2;}
+</style></head><body>
+  <h1>Settings — smooth curved gear (no square edges)</h1>
+  <p>Silhouette is built from a single continuously-curved polar curve (radius = R<sub>0</sub> + A·cos(9θ)), so there are no straight lines, joins, or square/sharp box edges anywhere — every tooth and valley is rounded. Center hole and stroke use round joins. Tooltip/aria included on the app-icon tile and the plain icon.</p>
+
+  <h1>App-icon tile</h1>
+  <div class="tile" title="Settings · Manage system configuration" aria-label="Settings">
+    <div class="grid" aria-hidden="true">
+      <i class="v" style="left:8.33%"></i><i class="v" style="left:25%"></i><i class="v" style="left:50%"></i><i class="v" style="left:75%"></i><i class="v" style="left:91.66%"></i>
+      <i class="h" style="top:8.33%"></i><i class="h" style="top:25%"></i><i class="h" style="top:50%"></i><i class="h" style="top:75%"></i><i class="h" style="top:91.66%"></i>
+    </div>
+    <img src="icons/gear-curved.svg" width="210" height="210" alt="Settings">
+  </div>
+
+  <h1>Plain icon — size range</h1>
+  <div class="row">
+    <div class="chip"><img src="icons/gear-curved.svg" width="16" height="16" alt="Settings"><span class="cap">16</span></div>
+    <div class="chip"><img src="icons/gear-curved.svg" width="24" height="24" alt="Settings"><span class="cap">24</span></div>
+    <div class="chip"><img src="icons/gear-curved.svg" width="32" height="32" alt="Settings"><span class="cap">32</span></div>
+    <div class="chip"><img src="icons/gear-curved.svg" width="48" height="48" alt="Settings"><span class="cap">48</span></div>
+    <div class="chip"><img src="icons/gear-curved.svg" width="64" height="64" alt="Settings"><span class="cap">64</span></div>
+    <div class="chip"><img src="icons/gear-curved.svg" width="128" height="128" alt="Settings"><span class="cap">128</span></div>
+    <div class="chip"><img src="icons/gear-curved.svg" width="256" height="256" alt="Settings"><span class="cap">256</span></div>
+  </div>
+</body></html>
